@@ -1,20 +1,20 @@
 {
-  "name": "python_codicefiscale",
-  "package": "python-codicefiscale",
-  "version": "1.0.0",
-  "title": "مكتبة python_codicefiscale — مكتبة codicefiscale للغة APL للغة APL",
-  "description": "مكتبة codicefiscale للغة APL. كلمات عربية للغة APL تلف حزمة codicefiscale.",
-  "entry": "python_codicefiscale_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-codicefiscale"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_codicefiscale"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_codicefiscale"
+ "name": "python_codicefiscale",
+ "package": "python-codicefiscale",
+ "version": "1.0.0",
+ "title": "مكتبة python_codicefiscale للغة APL",
+ "description": "مكتبة codicefiscale للغة APL. كلمات عربية للغة APL تلف حزمة codicefiscale.",
+ "entry": "python_codicefiscale_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-codicefiscale"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_codicefiscale"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_codicefiscale"
 }
